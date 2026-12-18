@@ -37,7 +37,6 @@ weeks/            weekly topic pages with the 5 problems
 submissions/      one folder per member (your work lives here)
 LEADERBOARD.md    auto-generated progress table
 scripts/          PR checker, leaderboard and weekly report
-ADMIN_GUIDE.md    for the DSA head: setup and weekly routine
 ```
 
 ## Schedule
