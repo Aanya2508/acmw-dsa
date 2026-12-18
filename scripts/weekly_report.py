@@ -40,7 +40,12 @@ def main() -> int:
         if not wdir.is_dir():
             missing.append(user)
             continue
-        n = len([p for p in wdir.iterdir() if p.suffix in SOLUTION_EXT])
+        if week == "week-00":
+            if (wdir / "hello.md").exists():
+                complete.append(user)
+            else:
+                partial.append(f"{user} (missing hello.md)")
+            continue
         notes = (wdir / "notes.md").exists()
         if n >= REQUIRED_SOLUTIONS and notes:
             complete.append(user)
