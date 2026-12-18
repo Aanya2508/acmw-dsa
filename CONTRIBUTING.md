@@ -93,7 +93,7 @@ A few seconds after you open the PR, a check runs at the bottom of the PR page.
 ```bash
 git clone https://github.com/<your-username>/acmw-dsa.git
 cd acmw-dsa
-git remote add upstream https://github.com/<ORG>/acmw-dsa.git
+git remote add upstream https://github.com/root2-at13/acmw-dsa.git
 git pull upstream main            # get the latest week
 git checkout -b week-01
 # add files under submissions/<your-username>/week-01/
