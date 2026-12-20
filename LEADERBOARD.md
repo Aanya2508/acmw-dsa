@@ -10,3 +10,4 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | 4 | [@deepthidongre](https://github.com/deepthidongre) | 0 | 0 | 0 |
 | 5 | [@jayathiAravapalli](https://github.com/jayathiAravapalli) | 0 | 0 | 0 |
 | 6 | [@nabamd](https://github.com/nabamd) | 0 | 0 | 0 |
+| 7 | [@saach-ii](https://github.com/saach-ii) | 0 | 0 | 0 |
