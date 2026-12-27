@@ -1,11 +1,13 @@
-// Problem: reverse-string
+// Problem: valid-palindrome
 // Approach:
-/* I used two pointers, one starting at the beginning and the other at the end of the character array.
-I swapped the characters at these positions using a temporary  variable, then moved left forward and right backward.
-I repeated this until the pointers met or crossed.
+/*I used two pointers, one starting at the beginning and the other at the end of the string.
+I converted the string to lowercase and used Character.isLetterOrDigit() to skip spaces and special characters.
+If both characters were alphanumeric, I compared them.If they didn't match, I returned false.
+ Otherwise, I moved both pointers towards the centre.
+If all valid characters matched, I returned true.
 */
 // Time: O(n)
-// Space: O(1)
+// Space: O(n) 
 import java.util.*;
 class Solution 
 {
