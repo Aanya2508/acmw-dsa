@@ -1,3 +1,11 @@
+// Problem: reverse-string
+// Approach:
+/* I used two pointers, one starting at the beginning and the other at the end of the character array.
+I swapped the characters at these positions using a temporary  variable, then moved left forward and right backward.
+I repeated this until the pointers met or crossed.
+*/
+// Time: O(n)
+// Space: O(1)
 import java.util.*;
 class Solution 
 {
