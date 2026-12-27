@@ -5,16 +5,16 @@ _Auto-generated after each merged PR. A week counts when it has 5+ solutions and
 | Rank | Member | Weeks completed | Solutions | Best streak |
 |---|---|---|---|---|
 | 🥇 | [@DR-1300](https://github.com/DR-1300) | 1 | 10 | 1 |
-| 🥈 | [@Chitranayak007](https://github.com/Chitranayak007) | 1 | 5 | 1 |
-| 🥉 | [@sanjanasalian757-png](https://github.com/sanjanasalian757-png) | 0 | 6 | 0 |
-| 4 | [@AadyaSingh123](https://github.com/AadyaSingh123) | 0 | 0 | 0 |
-| 5 | [@Aanya2508](https://github.com/Aanya2508) | 0 | 0 | 0 |
-| 6 | [@akshathashenoy2007-bot](https://github.com/akshathashenoy2007-bot) | 0 | 0 | 0 |
-| 7 | [@allupatisaanvi](https://github.com/allupatisaanvi) | 0 | 0 | 0 |
-| 8 | [@ananya-shetty02](https://github.com/ananya-shetty02) | 0 | 0 | 0 |
-| 9 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
-| 10 | [@asmitachaki02-astrotech](https://github.com/asmitachaki02-astrotech) | 0 | 0 | 0 |
-| 11 | [@deepthidongre](https://github.com/deepthidongre) | 0 | 0 | 0 |
+| 🥈 | [@deepthidongre](https://github.com/deepthidongre) | 1 | 9 | 1 |
+| 🥉 | [@Chitranayak007](https://github.com/Chitranayak007) | 1 | 5 | 1 |
+| 4 | [@sanjanasalian757-png](https://github.com/sanjanasalian757-png) | 0 | 6 | 0 |
+| 5 | [@AadyaSingh123](https://github.com/AadyaSingh123) | 0 | 0 | 0 |
+| 6 | [@Aanya2508](https://github.com/Aanya2508) | 0 | 0 | 0 |
+| 7 | [@akshathashenoy2007-bot](https://github.com/akshathashenoy2007-bot) | 0 | 0 | 0 |
+| 8 | [@allupatisaanvi](https://github.com/allupatisaanvi) | 0 | 0 | 0 |
+| 9 | [@ananya-shetty02](https://github.com/ananya-shetty02) | 0 | 0 | 0 |
+| 10 | [@anya-root132](https://github.com/anya-root132) | 0 | 0 | 0 |
+| 11 | [@asmitachaki02-astrotech](https://github.com/asmitachaki02-astrotech) | 0 | 0 | 0 |
 | 12 | [@IshaBhat17 ](https://github.com/IshaBhat17 ) | 0 | 0 | 0 |
 | 13 | [@jayathiAravapalli](https://github.com/jayathiAravapalli) | 0 | 0 | 0 |
 | 14 | [@jeanne-22](https://github.com/jeanne-22) | 0 | 0 | 0 |
